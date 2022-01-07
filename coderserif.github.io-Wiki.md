@@ -1,5 +1,5 @@
-## Welcome to the coderserif.github.io wiki!
+## hey wait no
 
 
-lmao wait there's a wiki?
-# ok
+ok yes there is a wiki but it is absolute bullcrap
+# now get out
